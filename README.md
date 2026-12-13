@@ -1,2 +1,0 @@
-# Ophidiophobia-REMASTERED
-NEW GAME
